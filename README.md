@@ -16,7 +16,7 @@ Me interesa el desarrollo de aplicaciones móviles y la creación de soluciones 
 ## 🚀 Proyectos destacados
 
 - **APP-RESERVAS-TUTORIAS:** desarrollo de interfaz móvil con Flutter y Dart para una aplicación de gestión de tutorías.
-- **PRUEBA2:** aplicación móvil relacionada con adopción de mascotas, desarrollada con Flutter y Supabase.
+- **PETADOPTV1:** aplicación móvil relacionada con adopción de mascotas, desarrollada con Flutter y Supabase.
 - **app-gestion-medicamentos:** aplicación Android.
 - **app-crypto:** aplicación Android para consulta de información de criptomonedas.
 
